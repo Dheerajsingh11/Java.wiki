@@ -3,7 +3,6 @@
 **Page Title:** `Home`
 
 **Content:**
-```markdown
 # Welcome to the Java Algorithms Repository Wiki
 
 This wiki provides detailed documentation for the Java Algorithms Repository. Here you will find information about the project's purpose, setup instructions, usage guides, and contributions.
@@ -15,22 +14,18 @@ This repository includes various Java implementations of classic algorithms and 
 ## Table of Contents
 
 - [Getting Started](./getting-started)
-- [Usage](./usage)
-- [Algorithms and Data Structures](./algorithms-data-structures)
 - [Contributing](./contributing)
 - [License](./license)
 - [FAQ](./faq)
 - [Contact](./contact)
 
 For more detailed information, click on the links above.
-```
 
 #### **Getting Started**
 
 **Page Title:** `Getting Started`
 
 **Content:**
-```markdown
 # Getting Started
 
 Follow these steps to get started with the Java Algorithms Repository.
@@ -51,7 +46,7 @@ git clone https://github.com/Dheerajsingh11/java.git
 
 Navigate to the project directory and compile the Java files:
 ```sh
-cd "Data Structures with Java/Arrays"
+cd Data Structures with Java/Arrays
 javac src/*.java
 ```
 
@@ -63,28 +58,26 @@ cd "Data Structures with Java/Arrays"
 java ClassName
 ```
 Replace `ClassName` with the name of the class containing the `main` method you wish to run.
-```
 
 #### **Contributing**
 
 **Page Title:** `Contributing`
 
 **Content:**
-```markdown
 # Contributing
 
-We welcome contributions to improve this repository! To contribute:
+We welcome contributions to improve this repository to contribute:
 
 1. **Fork the Repository**
    - Click the "Fork" button on the top right of the repository page.
 
 2. **Clone Your Fork**
-   - ```sh
+    ```sh
      git clone https://github.com/Dheerajsingh11/java.git
      ```
 
 3. **Create a New Branch**
-   - ```sh
+    ```sh
      git checkout -b feature/your-feature
      ```
 
@@ -92,20 +85,18 @@ We welcome contributions to improve this repository! To contribute:
    - Implement your changes and commit them.
 
 5. **Push Your Changes**
-   - ```sh
+    ```sh
      git push origin feature/your-feature
      ```
 
 6. **Open a Pull Request**
    - Submit a pull request to merge your changes into the main repository.
-```
 
 #### **FAQ**
 
 **Page Title:** `FAQ`
 
 **Content:**
-```markdown
 # Frequently Asked Questions (FAQ)
 
 **Q: What is this repository about?**
@@ -119,20 +110,17 @@ A: Follow the guidelines on the [Contributing](./contributing) page.
 **Q: Who can I contact for more information?**
 
 A: You can reach out via the [Contact](./contact) page.
-```
 
 #### **Contact**
 
 **Page Title:** `Contact`
 
 **Content:**
-```markdown
 # Contact
 
 For any questions or feedback, you can reach me at [dheerajsinghchauhan05@gmail.com](mailto:dheerajsinghchauhan05@gmail.com).
 
 You can also connect with me on [LinkedIn](https://www.linkedin.com/in/dheeraj-singh-a4aa1a12b).
-```
 
 ### 3. **Organize and Maintain**
 
